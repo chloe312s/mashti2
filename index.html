@@ -210,6 +210,159 @@ a.btn:active{transform:translateY(1px) scale(.99)}
 }
 @media(prefers-reduced-motion:reduce){.phone-connect .connect-ring,.phone-globe{animation:none}}
 </style>
+<style id="mashti-responsive-overhaul">
+/* Responsive overhaul: small phones, large phones, tablets, laptops and wide screens */
+html{width:100%;overflow-x:clip;scroll-padding-top:84px}
+body{width:100%;min-width:320px;overflow-x:clip}
+.wrap{width:min(1190px,calc(100% - 48px));margin-inline:auto}
+main,section,header,footer{max-width:100%}
+img,svg,video,canvas{max-width:100%;height:auto}
+h1,h2,h3,p,a,button,small,span{overflow-wrap:break-word}
+.hero,.hero-copy,.product-stage,.stage-copy,.phone-wrap,.visual{min-width:0;max-width:100%}
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.hero-copy{width:100%}
+.hero-wordmark{max-width:100%;font-size:clamp(42px,8.5vw,112px);letter-spacing:clamp(.015em,.09em,.13em);line-height:1.08}
+.hero-wordmark span{white-space:normal}
+.hero-wordmark b{letter-spacing:clamp(.16em,.45em,.52em);line-height:1.5}
+.hero-tagline{max-width:100%;line-height:1.5;text-wrap:balance}
+.lead,.hero-lead{max-width: min(100%,570px)}
+.hero-actions{align-items:center}
+.nav{min-width:0}
+.navlinks{flex-wrap:nowrap;white-space:nowrap}
+.btn{min-height:48px;max-width:100%;white-space:normal;text-wrap:balance}
+.product-stage{grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(20px,4vw,48px);padding:clamp(24px,4vw,52px);min-width:0}
+.stage-copy{width:100%;min-width:0;padding:0;align-self:center}
+.stage-copy h2{font-size:clamp(27px,3.8vw,46px);line-height:1.4;letter-spacing:-.7px}
+.stage-copy p{max-width:46ch;line-height:2.1}
+.phone-wrap{width:100%;min-width:0;height:390px;display:flex;justify-content:center;align-items:center;overflow:visible;transform:none;margin:0}
+.phone{width:min(250px,100%);max-width:100%;height:385px;flex:0 1 250px}
+.phone-time{font-size:clamp(24px,3vw,31px);font-variant-numeric:tabular-nums}
+.feature-grid,.plans,.steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+.feature,.plan,.step{min-width:0}
+.plan .btn{width:100%}
+.faq{width:min(100%,790px)}
+.footer .foot{flex-wrap:wrap}
+@media(max-width:1050px){
+ .navlinks{gap:12px;font-size:10px}
+ .nav-actions>.btn{padding:11px 14px}
+ .product-stage{gap:24px}
+ .stage-copy h2{font-size:clamp(27px,3.5vw,38px)}
+}
+@media(max-width:860px){
+ header{height:auto;min-height:70px}
+ header .nav{position:relative;height:60px;margin-top:7px;padding:0 14px;gap:10px}
+ .menu-toggle{display:block;flex:0 0 38px}
+ .navlinks{display:none;position:absolute;top:calc(100% + 9px);left:0;right:0;z-index:80;flex-direction:column;align-items:stretch;gap:0;white-space:normal;padding:8px;border:1px solid #aebaff35;border-radius:17px;background:#090e27f7;backdrop-filter:blur(20px);box-shadow:0 18px 45px #0009}
+ .navlinks.is-open{display:flex}
+ .navlinks a{padding:13px 15px;border-radius:10px}
+ .navlinks a+a{border-top:1px solid #ffffff12}
+ .hero{grid-template-columns:minmax(0,1fr);text-align:center;min-height:0;padding:52px 0 28px;gap:0}
+ .hero-copy{align-items:center}
+ .lead,.hero-lead{margin-inline:auto}
+ .hero-actions,.micro-proof{justify-content:center}
+ .visual{height:clamp(330px,54vw,440px);width:100%}
+ .product-stage{grid-template-columns:minmax(0,1fr);text-align:center;gap:18px;padding:34px 26px 24px}
+ .stage-copy{margin-inline:auto;text-align:center;padding:0}
+ .stage-copy p{margin-inline:auto}
+ .stage-copy .btn{margin-inline:auto}
+ .stage-copy small{display:block;margin:10px auto 0}
+ .phone-wrap{height:390px;margin-inline:auto}
+ .feature-grid,.plans,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:620px){
+ .wrap{width:calc(100% - 32px)}
+ header .nav{width:calc(100% - 20px);padding-inline:10px}
+ .brand{font-size:10px;letter-spacing:.8px;gap:7px}
+ .brand small{font-size:6px;letter-spacing:1.2px}
+ .logo{width:34px;height:34px;flex:0 0 34px}
+ .nav-actions{gap:6px}
+ .nav-actions>.btn{font-size:9px;padding:9px 10px;min-height:39px}
+ .lang{font-size:10px;padding:8px 9px}
+ .hero{padding:43px 0 20px}
+ .hero-wordmark{font-size:clamp(38px,11vw,64px);letter-spacing:.025em;margin-top:22px}
+ .hero-wordmark b{font-size:12px;letter-spacing:.28em;margin-top:12px}
+ .hero-tagline{font-size:clamp(17px,5vw,22px);letter-spacing:.03em;padding-inline:5px}
+ .hero-lead{font-size:12px;line-height:2.15;padding-inline:4px}
+ .hero-actions{gap:12px;margin-top:22px;flex-direction:column}
+ .hero-actions .hero-pill{width:min(100%,330px);min-width:0;min-height:58px}
+ .micro-proof{gap:9px;flex-wrap:wrap;margin-top:22px}
+ .visual{height:310px;margin:0;transform:none;overflow:hidden}
+ .aura{width:min(360px,95vw);height:min(360px,95vw)}
+ .planet{width:min(220px,62vw);height:min(220px,62vw)}
+ .ring{width:min(330px,94vw);height:min(330px,94vw)}
+ .ring.r2{width:min(275px,80vw);height:min(275px,80vw)}
+ .float-card{padding:10px 11px;font-size:9px}
+ .fc-top{top:18px;right:2px}
+ .fc-bottom{bottom:18px;left:2px}
+ .float-chip{font-size:8px;padding:7px 9px}
+ .chip-a{top:24%;left:0}.chip-b{bottom:23%;right:0}
+ .cosmos-art{height:clamp(260px,78vw,340px);width:100%;margin:8px auto 0;overflow:hidden}
+ .cosmos-core{width:min(190px,54vw);height:min(190px,54vw)}
+ .cosmos-orbit{width:115vw;height:52vw;max-height:210px}
+ .orbit-two{width:100vw;height:46vw;max-height:180px}
+ .orbit-three{width:88vw;height:38vw;max-height:145px}
+ .cosmos-caption{bottom:7px;font-size:8px;letter-spacing:1.3px}
+ .product-stage{width:calc(100% - 24px);margin:12px auto 48px;padding:27px 16px 18px;gap:12px;border-radius:21px}
+ .stage-copy h2{font-size:clamp(25px,7.5vw,34px);line-height:1.45;letter-spacing:-.5px}
+ .stage-copy p{font-size:12px;line-height:2.1}
+ .stage-copy .btn{width:min(100%,320px);min-height:58px}
+ .phone-wrap{height:385px;overflow:visible;transform:none;margin:0 auto}
+ .phone{width:min(250px,100%);height:380px;padding:22px 16px 12px;flex:0 1 250px}
+ .phone-brand{margin-top:18px}
+ .phone-label{margin-top:15px}
+ .phone-time{font-size:27px;line-height:1.2}
+ .phone-connect{margin-top:11px}
+ .connect-ring{width:70px;height:70px}
+ .phone-globe{min-height:48px}
+ .phone-bottom{font-size:7px;gap:4px}
+ .feature-grid,.plans,.steps{grid-template-columns:minmax(0,1fr);gap:13px}
+ .feature,.plan{padding:23px 20px}
+ .section{padding:60px 0}
+ .heading{font-size:clamp(25px,7vw,33px);line-height:1.5}
+ .sub{font-size:12px;line-height:2.15;margin-bottom:28px}
+ .platform-strip{gap:8px}
+ .platform{font-size:9px;padding:8px 11px}
+ .faq details{padding:15px}
+ .faq summary{line-height:1.9}
+ .final-cta{padding:37px 17px;border-radius:21px}
+ .final-cta .btn{width:min(100%,330px)}
+ .foot{flex-direction:column;text-align:center;gap:13px}
+ .social{justify-content:center}
+}
+@media(max-width:390px){
+ .wrap{width:calc(100% - 26px)}
+ header .nav{width:calc(100% - 14px);padding-inline:8px;gap:6px}
+ .brand{font-size:9px;letter-spacing:.4px}
+ .brand small{font-size:5.5px;letter-spacing:1px}
+ .nav-actions>.btn{font-size:8px;padding:8px}
+ .lang{padding:7px 8px}
+ .menu-toggle{width:34px;height:34px;flex-basis:34px;padding:7px}
+ .hero-wordmark{font-size:clamp(35px,10.5vw,42px)}
+ .hero-wordmark b{font-size:10px;letter-spacing:.24em}
+ .cosmos-art{height:260px}
+ .phone{padding-inline:13px}
+ .phone-time{font-size:25px}
+ .stage-copy h2{font-size:25px}
+ .product-stage{padding-inline:13px}
+}
+@media(min-width:861px) and (max-width:1100px){
+ .navlinks{gap:10px}
+ .brand{font-size:11px}
+ .nav-actions>.btn{padding-inline:12px}
+ .hero{gap:18px}
+ .visual{height:420px}
+ .planet{width:245px;height:245px}
+ .ring{width:370px;height:370px}
+ .float-card{padding:11px}
+}
+@media(min-width:1500px){
+ .wrap{width:min(1280px,calc(100% - 80px))}
+ .hero{min-height:760px}
+}
+@media(prefers-reduced-motion:reduce){
+ .aura,.planet,.float-card,.cosmos-halo,.cosmos-core{animation:none!important}
+}
+</style>
 </head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#"><span class="logo">M</span><span>MASHTI NETWORK<small>SECURE • PRIVATE • CONNECTED</small></span></a><nav class="navlinks" id="primaryNav"><a href="#features" data-fa="ویژگی‌ها" data-en="Features">ویژگی‌ها</a><a href="#plans" data-fa="پلن‌ها" data-en="Plans">پلن‌ها</a><a href="#how" data-fa="راهنمای خرید" data-en="How it works">راهنمای خرید</a><a href="#faq" data-fa="سوالات متداول" data-en="FAQ">سوالات متداول</a></nav><div class="nav-actions"><button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation"><span></span><span></span><span></span></button><button class="lang" id="langToggle" type="button" aria-label="Switch language">EN</button><a class="btn" href="https://t.me/MashtiNetwork" target="_blank" rel="noopener" data-fa="خرید و مشاوره ↗" data-en="Get started ↗">خرید و مشاوره ↗</a></div></div></header>
