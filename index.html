@@ -533,9 +533,63 @@ h1,h2,h3,p,a,button,small,span{overflow-wrap:break-word}
 .brand .logo{flex:0 0 43px}
 @media(max-width:620px){.brand .logo{flex-basis:36px;width:36px;height:36px;padding:4px;border-radius:11px}}
 </style>
+
+<style id="mashti-live-tools-v1">
+html{scroll-padding-top:90px}
+#live-status,#speed-test,#device-guides{scroll-margin-top:94px}
+.live-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:30px}
+.live-card,.speed-card,.device-panel{background:linear-gradient(145deg,#101735d9,#0a0e20eF);border:1px solid #a99cff28;border-radius:22px;padding:24px;box-shadow:0 18px 55px #0003}
+.live-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.live-top strong{margin-inline-start:auto;font-size:12px;color:#c7b9ff}
+.live-label{font-size:13px;font-weight:700}
+.live-dot{width:9px;height:9px;border-radius:50%;background:#4de0a0;box-shadow:0 0 14px #4de0a0aa;flex:0 0 9px}
+.live-dot.is-unknown{background:#9aa3c4;box-shadow:0 0 12px #9aa3c455}
+.live-card p{color:#aab4d2;font-size:12px;line-height:2;margin:16px 0}
+.live-card small,.live-foot{color:#8792b4;font-size:10px}
+.live-foot{display:flex;align-items:center;gap:12px;margin-top:17px;flex-wrap:wrap}
+.live-foot b{color:#d8d2ff;font-variant-numeric:tabular-nums}
+.live-refresh{margin-inline-start:auto;min-height:40px;padding:8px 16px}
+.speed-card{max-width:560px;margin:28px auto 0;text-align:center;display:flex;align-items:center;flex-direction:column;gap:13px}
+.speed-gauge{width:174px;height:174px;border:1px solid #a78bfa70;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:inset 0 0 38px #5135d933,0 0 42px #5135d922;background:radial-gradient(circle,#24205b88,#0b1024 70%)}
+.speed-gauge strong{font-size:42px;line-height:1.1;color:#fff;font-variant-numeric:tabular-nums}
+.speed-gauge span{font-size:11px;color:#b8a8ff;margin-top:7px}
+.speed-card p{font-size:12px;color:#c3cbe3;line-height:2}
+.speed-card .btn{min-width:190px;justify-content:center;cursor:pointer}
+.speed-card small{font-size:10px;color:#8994b6;line-height:1.8}
+.device-tabs{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:28px 0 15px}
+.device-tab{border:1px solid #a99cff35;border-radius:999px;background:#111832;color:#cbd2e9;padding:11px 17px;font:inherit;font-size:11px;cursor:pointer;transition:.2s}
+.device-tab.active{background:#eae5ff;color:#14132b;border-color:#eae5ff;box-shadow:0 6px 24px #a78bfa25}
+.device-panel{display:grid;grid-template-columns:90px minmax(0,1fr);gap:20px;align-items:start;max-width:800px;margin:auto}
+.device-icon{width:76px;height:76px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(145deg,#34246e,#131b42);color:#c3a9ff;font-size:32px}
+.device-panel h3{margin:0 0 12px;font-size:18px}
+.device-panel ol{padding-inline-start:22px;color:#b9c3df;font-size:12px;line-height:2.2;margin:0 0 18px}
+.device-panel li{padding-inline-start:4px;margin-bottom:4px}
+.device-panel .btn{display:inline-flex;min-height:46px;align-items:center;padding:10px 18px}
+button:disabled{opacity:.55;cursor:wait}
+@media(max-width:620px){
+ html{scroll-padding-top:78px}
+ #live-status,#speed-test,#device-guides{scroll-margin-top:82px}
+ .live-grid{grid-template-columns:minmax(0,1fr);gap:11px;margin-top:20px}
+ .live-card,.speed-card,.device-panel{padding:18px;border-radius:18px}
+ .live-top strong{font-size:11px}
+ .live-card p{margin:12px 0;font-size:11px}
+ .live-foot{gap:8px}
+ .live-refresh{width:100%;margin:7px 0 0}
+ .speed-card{margin-top:20px}
+ .speed-gauge{width:150px;height:150px}
+ .speed-gauge strong{font-size:36px}
+ .device-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:20px 0 12px}
+ .device-tab{padding:12px 8px;font-size:10px}
+ .device-panel{grid-template-columns:1fr;gap:12px}
+ .device-icon{width:55px;height:55px;border-radius:16px;font-size:25px}
+ .device-panel h3{font-size:16px}
+ .device-panel ol{font-size:11px;line-height:2.1}
+ .device-panel .btn{width:100%;justify-content:center;text-align:center}
+}
+</style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#"><span class="logo"><img src="./mashti-mark.svg" alt="" class="brand-mark"></span><span>MASHTI NETWORK<small>SECURE • PRIVATE • CONNECTED</small></span></a><nav class="navlinks" id="primaryNav"><a href="#features" data-fa="ویژگی‌ها" data-en="Features">ویژگی‌ها</a><a href="#plans" data-fa="پلن‌ها" data-en="Plans">پلن‌ها</a><a href="#how" data-fa="راهنمای خرید" data-en="How it works">راهنمای خرید</a><a href="#faq" data-fa="سوالات متداول" data-en="FAQ">سوالات متداول</a></nav><div class="nav-actions"><button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation"><span></span><span></span><span></span></button><button class="lang" id="langToggle" type="button" aria-label="Switch language">EN</button><a class="btn" href="https://t.me/MashtiNetwork" target="_blank" rel="noopener" data-fa="خرید و مشاوره ↗" data-en="Get started ↗">خرید و مشاوره ↗</a></div></div></header>
+<header><div class="wrap nav"><a class="brand" href="#"><span class="logo"><img src="./mashti-mark.svg" alt="" class="brand-mark"></span><span>MASHTI NETWORK<small>SECURE • PRIVATE • CONNECTED</small></span></a><nav class="navlinks" id="primaryNav"><a href="#features" data-fa="ویژگی‌ها" data-en="Features">ویژگی‌ها</a><a href="#plans" data-fa="پلن‌ها" data-en="Plans">پلن‌ها</a><a href="#how" data-fa="راهنمای خرید" data-en="How it works">راهنمای خرید</a><a href="#faq" data-fa="سوالات متداول" data-en="FAQ">سوالات متداول</a><a href="#live-status" data-fa="وضعیت شبکه" data-en="Network status">وضعیت شبکه</a><a href="#device-guides" data-fa="راهنمای دستگاه" data-en="Device guides">راهنمای دستگاه</a></nav><div class="nav-actions"><button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation"><span></span><span></span><span></span></button><button class="lang" id="langToggle" type="button" aria-label="Switch language">EN</button><a class="btn" href="https://t.me/MashtiNetwork" target="_blank" rel="noopener" data-fa="خرید و مشاوره ↗" data-en="Get started ↗">خرید و مشاوره ↗</a></div></div></header>
 <main>
 <section class="wrap hero" id="home">
 <div class="hero-copy reveal"><div class="eyebrow"><i class="pulse"></i><span data-fa="نسل تازه‌ای از اتصال" data-en="A new era of connection">نسل تازه‌ای از اتصال</span></div>
@@ -561,6 +615,10 @@ h1,h2,h3,p,a,button,small,span{overflow-wrap:break-word}
 <article class="plan reveal"><h3 data-fa="پلن اختصاصی" data-en="Custom">پلن اختصاصی</h3><div class="plan-desc" data-fa="متناسب با نیاز تو" data-en="Tailored to your needs">متناسب با نیاز تو</div><div class="price" data-fa="استعلام قیمت" data-en="Ask for pricing">استعلام قیمت</div><div class="price-note" data-fa="جزئیات در تلگرام" data-en="Details on Telegram">جزئیات در تلگرام</div><ul><li data-fa="مشاوره برای انتخاب سرویس" data-en="Personalized guidance">مشاوره برای انتخاب سرویس</li><li data-fa="بررسی دستگاه و نوع مصرف" data-en="Device and usage review">بررسی دستگاه و نوع مصرف</li><li data-fa="ارتباط مستقیم با پشتیبانی" data-en="Direct support contact">ارتباط مستقیم با پشتیبانی</li></ul><a class="btn ghost" href="https://t.me/MashtiNetwork" target="_blank" rel="noopener" data-fa="درخواست مشاوره ↗" data-en="Get advice ↗">درخواست مشاوره ↗</a></article>
 </div></div></section>
 <section class="section" id="how"><div class="wrap"><div class="center reveal"><div class="kicker">HOW IT WORKS</div><h2 class="heading" data-fa="شروع کار فقط سه قدم" data-en="Get started in three steps">شروع کار فقط سه قدم</h2><p class="sub" data-fa="از انتخاب تا اتصال، ساده و شفاف." data-en="From choosing a plan to getting connected, keep it simple.">از انتخاب تا اتصال، ساده و شفاف.</p></div><div class="steps"><div class="step reveal"><div class="step-no">01</div><h3 data-fa="وارد تلگرام شو" data-en="Visit our Telegram">وارد تلگرام شو</h3><p data-fa="از طریق دکمه خرید به تلگرام مشتی نتورک برو." data-en="Open the official MASHTI NETWORK Telegram page.">از طریق دکمه خرید به تلگرام مشتی نتورک برو.</p></div><div class="step reveal"><div class="step-no">02</div><h3 data-fa="پلن رو انتخاب کن" data-en="Choose your plan">پلن رو انتخاب کن</h3><p data-fa="قیمت و جزئیات سرویس‌ها رو ببین و سوالت رو از پشتیبانی بپرس." data-en="Review plan details and ask the support team any questions.">قیمت و جزئیات سرویس‌ها رو ببین و سوالت رو از پشتیبانی بپرس.</p></div><div class="step reveal"><div class="step-no">03</div><h3 data-fa="راهنمای اتصال رو بگیر" data-en="Get connected">راهنمای اتصال رو بگیر</h3><p data-fa="خریدت رو تکمیل کن و راهنمای مناسب دستگاهت رو دریافت کن." data-en="Complete your order and receive setup guidance for your device.">خریدت رو تکمیل کن و راهنمای مناسب دستگاهت رو دریافت کن.</p></div></div></div></section>
+
+<section class="section" id="live-status"><div class="wrap"><div class="center reveal"><div class="kicker">LIVE NETWORK STATUS</div><h2 class="heading" data-fa="وضعیت لحظه‌ای شبکه" data-en="Live network status">وضعیت لحظه‌ای شبکه</h2><p class="sub" data-fa="وضعیت دسترسی وب‌سایت به‌صورت خودکار بررسی می‌شود. وضعیت سرورهای VPN تا زمان اتصال مانیتورینگ واقعی، تأییدنشده است." data-en="Website availability is checked automatically. VPN server status remains unverified until a real monitoring source is connected.">وضعیت دسترسی وب‌سایت به‌صورت خودکار بررسی می‌شود. وضعیت سرورهای VPN تا زمان اتصال مانیتورینگ واقعی، تأییدنشده است.</p></div><div class="live-grid reveal"><article class="live-card"><div class="live-top"><span class="live-dot" id="siteStatusDot"></span><span class="live-label" data-fa="وضعیت وب‌سایت" data-en="Website status">وضعیت وب‌سایت</span><strong id="siteStatusText">در حال بررسی…</strong></div><p data-fa="دسترسی به همین وب‌سایت از مرورگر شما بررسی می‌شود." data-en="Checks whether this website is reachable from your browser.">دسترسی به همین وب‌سایت از مرورگر شما بررسی می‌شود.</p><small id="siteStatusTime">—</small></article><article class="live-card"><div class="live-top"><span class="live-dot is-unknown" id="vpnStatusDot"></span><span class="live-label" data-fa="سرورهای VPN" data-en="VPN servers">سرورهای VPN</span><strong id="vpnStatusText" data-fa="مانیتورینگ متصل نیست" data-en="Monitoring not connected">مانیتورینگ متصل نیست</strong></div><p data-fa="برای نمایش آنلاین/آفلاین واقعی باید API یا آدرس health-check سرورهای VPN متصل شود." data-en="A server health-check API is required to show real online/offline status.">برای نمایش آنلاین/آفلاین واقعی باید API یا آدرس health-check سرورهای VPN متصل شود.</p><small data-fa="بدون داده ساختگی" data-en="No fabricated status">بدون داده ساختگی</small></article></div><div class="live-foot"><span data-fa="آخرین بررسی" data-en="Last checked">آخرین بررسی</span><b id="lastLiveCheck">—</b><button class="btn ghost live-refresh" id="refreshLiveStatus" type="button" data-fa="بررسی دوباره" data-en="Check again">بررسی دوباره</button></div></div></section>
+<section class="section" id="speed-test"><div class="wrap"><div class="center reveal"><div class="kicker">CONNECTION CHECK</div><h2 class="heading" data-fa="سرعت اینترنتت رو بررسی کن" data-en="Check your internet speed">سرعت اینترنتت رو بررسی کن</h2><p class="sub" data-fa="این تست سرعت اتصال فعلی اینترنت را تخمین می‌زند و معیار سرعت سرور VPN نیست." data-en="This estimates your current internet connection speed; it does not measure VPN server throughput.">این تست سرعت اتصال فعلی اینترنت را تخمین می‌زند و معیار سرعت سرور VPN نیست.</p></div><div class="speed-card reveal"><div class="speed-gauge"><strong id="speedValue">—</strong><span>Mbps</span></div><p id="speedMessage" data-fa="برای شروع تست، دکمه زیر را بزن." data-en="Press the button below to start the test.">برای شروع تست، دکمه زیر را بزن.</p><button class="btn" id="runSpeedTest" type="button" data-fa="شروع تست سرعت" data-en="Start speed test">شروع تست سرعت</button><small id="speedMeta" data-fa="برای اندازه‌گیری، مقدار کمی داده دانلود می‌شود." data-en="A small test file will be downloaded for measurement.">برای اندازه‌گیری، مقدار کمی داده دانلود می‌شود.</small></div></div></section>
+<section class="section" id="device-guides"><div class="wrap"><div class="center reveal"><div class="kicker">SETUP GUIDE</div><h2 class="heading" data-fa="راهنمای شروع در دستگاه تو" data-en="Setup guide for your device">راهنمای شروع در دستگاه تو</h2><p class="sub" data-fa="دستگاهت رو انتخاب کن؛ برای دریافت فایل و تنظیمات دقیق متناسب با پلنت، راهنمای رسمی رو از پشتیبانی بگیر." data-en="Choose your device. Get the exact configuration and setup instructions for your plan from support.">دستگاهت رو انتخاب کن؛ برای دریافت فایل و تنظیمات دقیق متناسب با پلنت، راهنمای رسمی رو از پشتیبانی بگیر.</p></div><div class="device-tabs reveal" role="group" aria-label="Choose device"><button class="device-tab active" data-device="android" type="button">Android</button><button class="device-tab" data-device="ios" type="button">iPhone / iPad</button><button class="device-tab" data-device="windows" type="button">Windows</button><button class="device-tab" data-device="mac" type="button">macOS</button></div><article class="device-panel reveal"><div class="device-icon" id="deviceIcon">◈</div><div><h3 id="deviceTitle">اندروید</h3><ol id="deviceSteps"><li>از پشتیبانی، اپلیکیشن سازگار با پلنت را بپرس.</li><li>لینک نصب و فایل یا QR اختصاصی خودت را دریافت کن.</li><li>پروفایل را وارد کن و پس از راهنمایی پشتیبانی متصل شو.</li></ol><a class="btn ghost" href="https://t.me/MashtiNetwork" target="_blank" rel="noopener" data-fa="دریافت راهنمای نصب در تلگرام ↗" data-en="Get setup help on Telegram ↗">دریافت راهنمای نصب در تلگرام ↗</a></div></article></div></section>
 <section class="section" id="faq"><div class="wrap"><div class="center reveal"><div class="kicker">FAQ</div><h2 class="heading" data-fa="سوال‌های پرتکرار" data-en="Frequently asked questions">سوال‌های پرتکرار</h2><p class="sub" data-fa="جواب سوالت رو پیدا نکردی؟ در تلگرام پیام بده." data-en="Didn't find your answer? Send us a message on Telegram.">جواب سوالت رو پیدا نکردی؟ در تلگرام پیام بده.</p></div><div class="faq reveal">
 <details><summary data-fa="چطور سرویس بخرم؟" data-en="How can I purchase a service?">چطور سرویس بخرم؟</summary><p data-fa="روی دکمه خرید بزن تا وارد تلگرام مشتی نتورک شوی. اطلاعات پلن‌ها و روش سفارش را از آنجا دریافت می‌کنی." data-en="Click any purchase button to visit MASHTI NETWORK on Telegram, where you can review plans and ordering instructions.">روی دکمه خرید بزن تا وارد تلگرام مشتی نتورک شوی. اطلاعات پلن‌ها و روش سفارش را از آنجا دریافت می‌کنی.</p></details>
 <details><summary data-fa="قیمت و مدت اعتبار پلن‌ها چقدره؟" data-en="What are the prices and validity periods?">قیمت و مدت اعتبار پلن‌ها چقدره؟</summary><p data-fa="برای نمایش اطلاعات دقیق و به‌روز، قیمت و مدت اعتبار از طریق تلگرام اعلام می‌شود." data-en="For accurate, up-to-date pricing and validity, please check with us on Telegram.">برای نمایش اطلاعات دقیق و به‌روز، قیمت و مدت اعتبار از طریق تلگرام اعلام می‌شود.</p></details>
@@ -619,6 +677,63 @@ if('IntersectionObserver' in window){
  };
  render();
  window.setInterval(() => { elapsed += 1; render(); }, 1000);
+})();
+</script>
+
+<script id="mashti-live-tools-script">
+(() => {
+ const $ = id => document.getElementById(id);
+ const fa = () => document.documentElement.lang !== 'en';
+ const stamp = () => new Date().toLocaleTimeString(fa()?'fa-IR':'en-US',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
+ async function checkSite(){
+  const dot=$('siteStatusDot'), label=$('siteStatusText'), time=$('siteStatusTime'), last=$('lastLiveCheck');
+  label.textContent=fa()?'در حال بررسی…':'Checking…';
+  try{
+   const response=await fetch(location.href,{method:'HEAD',cache:'no-store'});
+   if(!response.ok) throw new Error('HTTP '+response.status);
+   dot.classList.remove('is-unknown');dot.style.background='#4de0a0';dot.style.boxShadow='0 0 14px #4de0a0aa';
+   label.textContent=fa()?'آنلاین':'Online';
+  }catch(e){
+   dot.classList.add('is-unknown');dot.style.background='#ffbd69';dot.style.boxShadow='0 0 14px #ffbd6966';
+   label.textContent=fa()?'قابل بررسی نیست':'Could not verify';
+  }
+  time.textContent=stamp();last.textContent=stamp();
+ }
+ $('refreshLiveStatus')?.addEventListener('click',checkSite);
+ checkSite();window.setInterval(checkSite,60000);
+ const deviceCopy={
+  android:{fa:'اندروید',en:'Android',stepsFa:['از پشتیبانی، اپلیکیشن سازگار با پلنت را بپرس.','لینک نصب و فایل یا QR اختصاصی خودت را دریافت کن.','پروفایل را وارد کن و پس از راهنمایی پشتیبانی متصل شو.'],stepsEn:['Ask support which app is compatible with your plan.','Receive the installation link and your personal configuration or QR code.','Import the profile and connect using the supplied instructions.']},
+  ios:{fa:'آیفون و آیپد',en:'iPhone & iPad',stepsFa:['نسخه iOS و مدل دستگاهت را به پشتیبانی اعلام کن.','اپلیکیشن و روش واردکردن پروفایل مناسب پلنت را دریافت کن.','پروفایل را اضافه کن و مراحل اتصال را طبق راهنما انجام بده.'],stepsEn:['Tell support your iOS version and device model.','Get the compatible app and profile import instructions.','Add the profile and follow the connection steps.']},
+  windows:{fa:'ویندوز',en:'Windows',stepsFa:['نسخه ویندوز و معماری دستگاهت را مشخص کن.','لینک کلاینت و فایل تنظیمات مناسب پلنت را از پشتیبانی بگیر.','کلاینت را نصب، پروفایل را وارد و اتصال را فعال کن.'],stepsEn:['Confirm your Windows version and device architecture.','Get the compatible client and configuration from support.','Install the client, import the profile and connect.']},
+  mac:{fa:'مک‌اواس',en:'macOS',stepsFa:['نسخه macOS دستگاهت را بررسی کن.','کلاینت و پروفایل سازگار با سرویس خریداری‌شده را دریافت کن.','پروفایل را وارد کن و با راهنمایی پشتیبانی متصل شو.'],stepsEn:['Check your macOS version.','Get the client and profile compatible with your purchased service.','Import the profile and connect with the supplied guide.']}
+ };
+ function selectDevice(key){
+  const d=deviceCopy[key];if(!d)return;
+  $('deviceTitle').textContent=fa()?d.fa:d.en;
+  $('deviceSteps').innerHTML=(fa()?d.stepsFa:d.stepsEn).map(x=>'<li>'+x+'</li>').join('');
+  document.querySelectorAll('.device-tab').forEach(b=>b.classList.toggle('active',b.dataset.device===key));
+ }
+ document.querySelectorAll('.device-tab').forEach(b=>b.addEventListener('click',()=>selectDevice(b.dataset.device)));
+ const speedBtn=$('runSpeedTest');
+ speedBtn?.addEventListener('click',async()=>{
+  const value=$('speedValue'),msg=$('speedMessage'),meta=$('speedMeta');
+  speedBtn.disabled=true;value.textContent='…';
+  msg.textContent=fa()?'در حال اندازه‌گیری؛ لطفاً صبر کن…':'Measuring, please wait…';
+  const started=performance.now(),controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),18000);
+  try{
+   const bytes=5000000;
+   const response=await fetch('https://speed.cloudflare.com/__down?bytes='+bytes+'&cache='+Date.now(),{cache:'no-store',signal:controller.signal});
+   if(!response.ok)throw new Error('Test endpoint unavailable');
+   const data=await response.arrayBuffer();
+   const seconds=(performance.now()-started)/1000;
+   const mbps=(data.byteLength*8/seconds/1000000);
+   value.textContent=mbps.toFixed(1);
+   msg.textContent=fa()?'تست اتصال اینترنت تمام شد.':'Internet connection test complete.';
+   meta.textContent=(fa()?'زمان پاسخ تقریبی: ':'Approx. elapsed time: ')+(seconds.toFixed(2))+'s · '+(fa()?'این عدد سرعت VPN نیست.':'This is not VPN throughput.');
+  }catch(e){
+   value.textContent='—';msg.textContent=fa()?'تست انجام نشد؛ اتصال یا دسترسی به سرویس تست را بررسی کن.':'Test failed. Check your connection or access to the test service.';
+  }finally{clearTimeout(timeout);speedBtn.disabled=false;}
+ });
 })();
 </script>
 </body></html>
