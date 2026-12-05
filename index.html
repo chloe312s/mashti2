@@ -473,6 +473,59 @@ h1,h2,h3,p,a,button,small,span{overflow-wrap:break-word}
   .feature:hover,.plan:hover,.btn:hover{transform:none}
 }
 </style>
+<style id="mashti-mobile-final-layout">
+/* Screenshot-led mobile corrections */
+@media(max-width:620px){
+  html{scroll-padding-top:92px}
+  header{position:sticky;top:0;z-index:100;height:64px;padding-top:0}
+  header .nav{height:56px;position:relative;z-index:101}
+  main section[id],main section,.product-stage{scroll-margin-top:88px}
+  .hero{padding-top:30px;padding-bottom:24px;min-height:0;display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .hero-copy{width:100%;max-width:560px;margin-inline:auto}
+  .hero-actions{margin-top:20px}
+  .visual{width:100%;height:clamp(280px,78vw,320px);margin:14px auto 0;overflow:hidden}
+  .product-stage{
+    display:flex;flex-direction:column;align-items:stretch;
+    width:calc(100% - 24px);height:auto;min-height:0;
+    margin:18px auto 44px;padding:26px 16px 22px;
+    gap:10px;overflow:visible;
+  }
+  .stage-copy{width:100%;max-width:520px;margin:0 auto;text-align:center}
+  .stage-copy h2{max-width:100%;margin:10px auto 10px;line-height:1.5}
+  .stage-copy p{max-width:38ch;margin:0 auto 15px}
+  .stage-copy .btn{display:flex;width:min(100%,320px);margin:0 auto;min-height:54px}
+  .phone-wrap{
+    display:flex;width:100%;height:auto;min-height:0;
+    justify-content:center;align-items:flex-start;
+    margin:8px auto 0;padding:0 0 2px;
+    overflow:visible;transform:none;
+  }
+  .phone{
+    position:relative;display:block;flex:0 1 250px;
+    width:min(250px,100%);max-width:100%;height:380px;
+    min-height:380px;margin:0 auto;
+    border-radius:31px 31px 22px 22px;
+  }
+  .phone-bottom{position:absolute;left:15px;right:15px;bottom:10px}
+  .phone-globe{bottom:30px}
+  .phone-time{font-size:clamp(25px,7vw,29px);line-height:1.25}
+  .section{scroll-margin-top:88px}
+  .feature-grid,.plans,.steps{gap:12px}
+  .feature,.plan,.step{min-width:0}
+  .final-cta{margin-inline:0}
+}
+@media(max-width:390px){
+  .hero{padding-top:24px}
+  .visual{height:270px}
+  .product-stage{width:calc(100% - 20px);padding:23px 13px 18px}
+  .phone{width:min(232px,100%);height:372px;min-height:372px}
+  .phone-wrap{margin-top:5px}
+}
+@media(min-width:391px) and (max-width:620px){
+  .product-stage{padding-inline:18px}
+  .phone{width:244px;flex-basis:244px}
+}
+</style>
 </head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#"><span class="logo">M</span><span>MASHTI NETWORK<small>SECURE • PRIVATE • CONNECTED</small></span></a><nav class="navlinks" id="primaryNav"><a href="#features" data-fa="ویژگی‌ها" data-en="Features">ویژگی‌ها</a><a href="#plans" data-fa="پلن‌ها" data-en="Plans">پلن‌ها</a><a href="#how" data-fa="راهنمای خرید" data-en="How it works">راهنمای خرید</a><a href="#faq" data-fa="سوالات متداول" data-en="FAQ">سوالات متداول</a></nav><div class="nav-actions"><button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation"><span></span><span></span><span></span></button><button class="lang" id="langToggle" type="button" aria-label="Switch language">EN</button><a class="btn" href="https://t.me/MashtiNetwork" target="_blank" rel="noopener" data-fa="خرید و مشاوره ↗" data-en="Get started ↗">خرید و مشاوره ↗</a></div></div></header>
