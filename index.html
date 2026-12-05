@@ -180,6 +180,36 @@ a.btn:focus-visible,button:focus-visible,.navlinks a:focus-visible{outline:2px s
 }
 @media(prefers-reduced-motion:reduce){.btn:hover{transform:none}}
 </style>
+
+<style id="mashti-cta-phone-polish">
+/* Keep decorative layers from intercepting clicks; make the whole CTA hit area active */
+.btn,.hero-pill,.hero-actions a,.final-cta a.btn,.stage-copy a.btn{
+  position:relative;z-index:5;display:inline-flex;align-items:center;justify-content:center;
+  min-height:58px;line-height:1.5;pointer-events:auto;isolation:isolate;
+  -webkit-tap-highlight-color:transparent;touch-action:manipulation;
+}
+.hero-actions,.final-cta,.stage-copy{position:relative;isolation:isolate}
+.final-cta:before,.final-cta:after,.stage-grid,.cosmos-art,.phone-glow{pointer-events:none}
+.btn>*{position:relative;z-index:1;pointer-events:none}
+a.btn{cursor:pointer}
+a.btn:active{transform:translateY(1px) scale(.99)}
+.hero-pill{padding:16px 30px;min-width:210px}
+.phone-time{font-variant-numeric:tabular-nums;letter-spacing:-.04em;text-align:center;text-shadow:0 0 22px #b4a1ff55;transition:opacity .2s}
+.phone-connect .connect-ring{animation:phonePulse 2.8s ease-in-out infinite;will-change:transform,box-shadow}
+.phone-connect .connect-ring span{display:grid;place-items:center;width:100%;height:100%}
+.phone-globe{animation:phoneGlow 4s ease-in-out infinite alternate}
+.phone-bottom{display:flex;align-items:center;justify-content:space-between;gap:5px}
+.phone-bottom span{white-space:nowrap}
+@keyframes phonePulse{0%,100%{transform:scale(1);box-shadow:0 0 0 0 #9c7bff44,0 0 22px #936cff66}50%{transform:scale(1.055);box-shadow:0 0 0 9px #9c7bff0a,0 0 34px #936cffaa}}
+@keyframes phoneGlow{from{filter:brightness(.85)}to{filter:brightness(1.25)}}
+@media(max-width:620px){
+ .hero-actions a.btn{width:min(100%,320px);min-height:60px}
+ .final-cta a.btn{width:min(100%,340px);min-height:60px}
+ .stage-copy a.btn{width:min(100%,320px);min-height:58px}
+ .phone-time{font-size:29px;line-height:1.3}
+}
+@media(prefers-reduced-motion:reduce){.phone-connect .connect-ring,.phone-globe{animation:none}}
+</style>
 </head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#"><span class="logo">M</span><span>MASHTI NETWORK<small>SECURE • PRIVATE • CONNECTED</small></span></a><nav class="navlinks" id="primaryNav"><a href="#features" data-fa="ویژگی‌ها" data-en="Features">ویژگی‌ها</a><a href="#plans" data-fa="پلن‌ها" data-en="Plans">پلن‌ها</a><a href="#how" data-fa="راهنمای خرید" data-en="How it works">راهنمای خرید</a><a href="#faq" data-fa="سوالات متداول" data-en="FAQ">سوالات متداول</a></nav><div class="nav-actions"><button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation"><span></span><span></span><span></span></button><button class="lang" id="langToggle" type="button" aria-label="Switch language">EN</button><a class="btn" href="https://t.me/MashtiNetwork" target="_blank" rel="noopener" data-fa="خرید و مشاوره ↗" data-en="Get started ↗">خرید و مشاوره ↗</a></div></div></header>
@@ -249,5 +279,23 @@ if('IntersectionObserver' in window){
  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('in');observer.unobserve(entry.target)}}),{threshold:.08,rootMargin:'0px 0px -30px 0px'});
  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 }else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));}
+</script>
+
+<script id="mashti-phone-demo-timer">
+(() => {
+ const clock = document.querySelector('.phone-time');
+ if (!clock || clock.dataset.timerReady === 'true') return;
+ clock.dataset.timerReady = 'true';
+ // Demo-only elapsed session timer; it does not indicate a real VPN connection.
+ let elapsed = 5 * 60 + 12;
+ const render = () => {
+   const h = Math.floor(elapsed / 3600);
+   const m = Math.floor((elapsed % 3600) / 60);
+   const sec = elapsed % 60;
+   clock.textContent = [h,m,sec].map(n => String(n).padStart(2,'0')).join(':');
+ };
+ render();
+ window.setInterval(() => { elapsed += 1; render(); }, 1000);
+})();
 </script>
 </body></html>
