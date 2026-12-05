@@ -113,9 +113,76 @@ h1,.heading,.stage-copy h2{max-width:100%;text-wrap:balance}
 html[dir="ltr"] .hero-wordmark{letter-spacing:clamp(.01em,.075em,.11em)}
 html[dir="ltr"] .hero-wordmark b{letter-spacing:clamp(.15em,.4em,.48em)}
 </style>
+
+<style id="mashti-final-layout-audit">
+/* Final layout audit: phone mockup, responsive navigation and reliable controls */
+.product-stage{grid-template-columns:minmax(0,1fr) minmax(250px,.82fr);gap:clamp(24px,4vw,58px);align-items:center;padding:38px clamp(22px,5vw,64px) 0}
+.stage-copy{min-width:0;max-width:520px;width:100%;padding:0 0 42px}
+.stage-copy h2{line-height:1.35;max-width:100%;text-wrap:balance;overflow-wrap:normal}
+.stage-copy p{line-height:2;max-width:42ch}
+.stage-copy .btn{margin-inline-end:8px}
+.phone-wrap{height:390px;min-width:0;align-items:flex-end}
+.phone{height:385px;display:flex;flex-direction:column;align-items:stretch;gap:0;padding:24px 18px 13px}
+.phone-status{flex:0 0 auto;min-height:12px}
+.phone-brand{flex:0 0 auto;margin-top:22px}
+.phone-label{flex:0 0 auto;margin-top:19px;line-height:1.6}
+.phone-time{flex:0 0 auto;margin-top:5px;line-height:1.15;font-size:clamp(25px,2.4vw,31px)}
+.phone-location{flex:0 0 auto;margin-top:7px;line-height:1.5}
+.phone-connect{flex:0 0 auto;margin-top:14px}
+.connect-ring{width:78px;height:78px}
+.phone-connect small{margin-top:5px}
+.phone-globe{position:relative;inset:auto;height:56px;min-height:56px;flex:1 1 auto;margin-top:4px;background:radial-gradient(ellipse at 50% 100%,#7d4dff99,transparent 70%)}
+.phone-globe-lines{inset:5px 15px 0}
+.phone-bottom{position:relative;inset:auto;flex:0 0 auto;margin-top:4px;padding-top:5px;min-height:16px}
+.stage-copy small{line-height:1.7}
+.btn{cursor:pointer;touch-action:manipulation}
+a.btn:focus-visible,button:focus-visible,.navlinks a:focus-visible{outline:2px solid #d5ddff;outline-offset:4px}
+.menu-toggle{display:none;width:38px;height:38px;padding:9px;border:1px solid #ffffff25;border-radius:50%;background:#ffffff0b;color:#fff;cursor:pointer}
+.menu-toggle span{display:block;width:17px;height:2px;margin:3px auto;border-radius:4px;background:currentColor}
+@media(max-width:900px){
+ .product-stage{grid-template-columns:minmax(0,1fr);gap:8px;padding:34px 26px 0;text-align:center}
+ .stage-copy{margin-inline:auto;padding:0 0 8px;text-align:center}
+ .stage-copy p{margin-inline:auto}
+ .stage-copy .btn{margin:0 auto}
+ .stage-copy small{display:block;margin:10px auto 0}
+ .phone-wrap{height:390px;margin-inline:auto;width:100%}
+ .phone{width:250px}
+}
+@media(max-width:620px){
+ header{height:auto;min-height:70px}
+ header .nav{position:relative;height:58px;margin-top:7px;padding:0 12px;gap:8px}
+ .menu-toggle{display:block;flex:0 0 auto}
+ .nav-actions{gap:7px}
+ .nav-actions>.btn{padding:9px 11px;font-size:10px}
+ .navlinks{display:none;position:absolute;top:calc(100% + 9px);left:0;right:0;z-index:60;flex-direction:column;align-items:stretch;gap:0;padding:8px;border:1px solid #aebaff35;border-radius:17px;background:#090e27f5;backdrop-filter:blur(20px);box-shadow:0 18px 45px #0009}
+ .navlinks.is-open{display:flex}
+ .navlinks a{padding:13px 15px;border-radius:10px}
+ .navlinks a+a{border-top:1px solid #ffffff12}
+ .product-stage{margin-top:14px;margin-bottom:58px;padding:28px 17px 0;border-radius:22px;gap:10px}
+ .stage-copy h2{font-size:clamp(27px,7.5vw,36px);letter-spacing:-.5px}
+ .stage-copy p{font-size:12px;line-height:2.05}
+ .phone-wrap{height:385px;overflow:hidden}
+ .phone{width:min(250px,100%);height:380px;padding:22px 17px 12px}
+ .phone-brand{margin-top:19px}
+ .phone-label{margin-top:16px}
+ .phone-connect{margin-top:12px}
+ .connect-ring{width:72px;height:72px}
+ .phone-globe{min-height:49px}
+ .phone-bottom{font-size:7px}
+}
+@media(max-width:360px){
+ .brand{font-size:9px;letter-spacing:1px}
+ .brand small{letter-spacing:1.4px}
+ .nav-actions>.btn{font-size:9px;padding:8px}
+ .lang{padding:8px 9px}
+ .phone{padding-inline:14px}
+ .phone-time{font-size:25px}
+}
+@media(prefers-reduced-motion:reduce){.btn:hover{transform:none}}
+</style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#"><span class="logo">M</span><span>MASHTI NETWORK<small>SECURE • PRIVATE • CONNECTED</small></span></a><nav class="navlinks"><a href="#features" data-fa="ویژگی‌ها" data-en="Features">ویژگی‌ها</a><a href="#plans" data-fa="پلن‌ها" data-en="Plans">پلن‌ها</a><a href="#how" data-fa="راهنمای خرید" data-en="How it works">راهنمای خرید</a><a href="#faq" data-fa="سوالات متداول" data-en="FAQ">سوالات متداول</a></nav><div class="nav-actions"><button class="lang" id="langToggle" type="button" aria-label="Switch language">EN</button><a class="btn" href="https://t.me/MashtiNetwork" target="_blank" rel="noopener" data-fa="خرید و مشاوره ↗" data-en="Get started ↗">خرید و مشاوره ↗</a></div></div></header>
+<header><div class="wrap nav"><a class="brand" href="#"><span class="logo">M</span><span>MASHTI NETWORK<small>SECURE • PRIVATE • CONNECTED</small></span></a><nav class="navlinks" id="primaryNav"><a href="#features" data-fa="ویژگی‌ها" data-en="Features">ویژگی‌ها</a><a href="#plans" data-fa="پلن‌ها" data-en="Plans">پلن‌ها</a><a href="#how" data-fa="راهنمای خرید" data-en="How it works">راهنمای خرید</a><a href="#faq" data-fa="سوالات متداول" data-en="FAQ">سوالات متداول</a></nav><div class="nav-actions"><button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation"><span></span><span></span><span></span></button><button class="lang" id="langToggle" type="button" aria-label="Switch language">EN</button><a class="btn" href="https://t.me/MashtiNetwork" target="_blank" rel="noopener" data-fa="خرید و مشاوره ↗" data-en="Get started ↗">خرید و مشاوره ↗</a></div></div></header>
 <main>
 <section class="wrap hero" id="home">
 <div class="hero-copy reveal"><div class="eyebrow"><i class="pulse"></i><span data-fa="نسل تازه‌ای از اتصال" data-en="A new era of connection">نسل تازه‌ای از اتصال</span></div>
@@ -152,8 +219,35 @@ html[dir="ltr"] .hero-wordmark b{letter-spacing:clamp(.15em,.4em,.48em)}
 <footer class="footer"><div class="wrap foot"><a class="brand" href="#"><span class="logo">M</span><span>MASHTI NETWORK<small>SECURE • FAST • FREE</small></span></a><span data-fa="© مشتی نتورک — تمامی حقوق محفوظ است." data-en="© MASHTI NETWORK — All rights reserved.">© مشتی نتورک — تمامی حقوق محفوظ است.</span><div class="social"><a href="https://t.me/MashtiNetwork" target="_blank" rel="noopener">TELEGRAM ↗</a></div></div></footer>
 <script>
 const toggle=document.getElementById('langToggle');
-function setLanguage(lang){const en=lang==='en';document.documentElement.lang=lang;document.documentElement.dir=en?'ltr':'rtl';document.querySelectorAll('[data-fa][data-en]').forEach(el=>{el.textContent=en?el.dataset.en:el.dataset.fa});toggle.textContent=en?'FA':'EN';toggle.setAttribute('aria-label',en?'Switch to Persian':'Switch to English');document.title=en?'MASHTI NETWORK — Beyond Boundaries':'مشتی نتورک | اینترنت، بدون مرز';}
+const menuToggle=document.getElementById('menuToggle');
+const primaryNav=document.getElementById('primaryNav');
+function setLanguage(lang){
+ const en=lang==='en';
+ document.documentElement.lang=lang;
+ document.documentElement.dir=en?'ltr':'rtl';
+ document.querySelectorAll('[data-fa][data-en]').forEach(el=>{el.textContent=en?el.dataset.en:el.dataset.fa});
+ toggle.textContent=en?'FA':'EN';
+ toggle.setAttribute('aria-label',en?'Switch to Persian':'Switch to English');
+ document.title=en?'MASHTI NETWORK — Beyond Boundaries':'مشتی نتورک | اینترنت، بدون مرز';
+}
 toggle.addEventListener('click',()=>setLanguage(document.documentElement.lang==='fa'?'en':'fa'));
-if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('in');observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));}else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));}
+function closeMenu(){primaryNav.classList.remove('is-open');menuToggle.setAttribute('aria-expanded','false');menuToggle.setAttribute('aria-label','Open navigation')}
+menuToggle.addEventListener('click',()=>{
+ const open=primaryNav.classList.toggle('is-open');
+ menuToggle.setAttribute('aria-expanded',String(open));
+ menuToggle.setAttribute('aria-label',open?'Close navigation':'Open navigation');
+});
+primaryNav.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',closeMenu));
+document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMenu()});
+document.querySelectorAll('a[href^="#"]').forEach(link=>{
+ link.addEventListener('click',event=>{
+  const target=document.querySelector(link.getAttribute('href'));
+  if(target){event.preventDefault();target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}
+ });
+});
+if('IntersectionObserver' in window){
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('in');observer.unobserve(entry.target)}}),{threshold:.08,rootMargin:'0px 0px -30px 0px'});
+ document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+}else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));}
 </script>
 </body></html>
