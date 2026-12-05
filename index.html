@@ -44,6 +44,75 @@ html[dir="ltr"] .hero-wordmark{letter-spacing:.13em}html[dir="rtl"] .hero-wordma
 @media(max-width:620px){header{height:76px}.nav{height:54px;margin-top:10px;padding:0 12px}.brand{font-size:10px;letter-spacing:1px}.brand small{font-size:6px}.nav-actions>.btn{padding:10px 14px;font-size:9px}.hero{padding-top:55px}.hero-wordmark{font-size:clamp(43px,12vw,70px);letter-spacing:.08em}.hero-wordmark b{font-size:12px;letter-spacing:.4em}.hero-tagline{font-size:18px}.hero-lead{font-size:11px;padding:0 8px}.cosmos-art{height:290px;margin-top:18px}.cosmos-core{width:180px;height:180px}.cosmos-orbit{height:150px}.orbit-two{height:125px}.orbit-three{height:110px}.cosmos-caption{font-size:7px;bottom:3px}.product-stage{margin-top:5px;margin-bottom:55px;min-height:650px;border-radius:20px}.stage-copy h2{font-size:30px}.phone-wrap{height:350px}.phone{width:225px;height:345px}.phone-time{font-size:27px}.phone-globe{height:80px}.section{padding:68px 0}}
 @media(prefers-reduced-motion:reduce){.cosmos-halo,.cosmos-core{animation:none!important}}
 </style>
+<style id="mashti-layout-fixes">
+*,*::before,*::after{min-width:0}
+img,svg,video{max-width:100%;height:auto}
+.wrap{width:min(1160px,calc(100% - 48px))}
+h1,h2,h3,p,.lead,.sub,.feature p,.plan-desc,.price-note,.step p,.faq p,.stage-copy p{overflow-wrap:anywhere;text-wrap:pretty}
+h1,.heading,.stage-copy h2{max-width:100%;text-wrap:balance}
+.hero{width:100%;padding-inline:0}
+.hero-copy{width:min(100%,850px);margin-inline:auto}
+.hero-wordmark{width:100%;font-size:clamp(42px,9vw,116px);letter-spacing:clamp(.015em,.09em,.13em);line-height:1.08}
+.hero-wordmark span{white-space:normal;overflow-wrap:anywhere}
+.hero-wordmark b{letter-spacing:clamp(.18em,.45em,.52em);line-height:1.7}
+.hero-tagline{max-width:100%;line-height:1.5;text-wrap:balance}
+.hero-lead{width:min(100%,570px);padding-inline:8px}
+.hero-actions{flex-wrap:wrap}
+.cosmos-art{max-width:100%;overflow:visible}
+.product-stage{grid-template-columns:minmax(0,1fr) minmax(260px,.85fr);gap:clamp(22px,5vw,64px);padding:clamp(28px,5vw,56px);align-items:center}
+.stage-copy{width:100%;max-width:520px;min-width:0}
+.stage-copy h2{line-height:1.35;overflow-wrap:anywhere}
+.stage-copy p{max-width:48ch;line-height:2.05}
+.phone-wrap{min-width:0;display:grid;place-items:center}
+.phone{max-width:100%}
+.feature-grid,.plans{align-items:stretch}
+.feature,.plan{height:100%;min-width:0}
+.feature h3,.plan h3{line-height:1.6;overflow-wrap:anywhere}
+.feature p,.plan li{line-height:2.15}
+.plan ul{padding-inline-start:0}
+.btn{max-width:100%;white-space:normal;text-align:center;line-height:1.6}
+.nav{min-width:0}.navlinks{flex-wrap:wrap}
+.footer .brand{flex-shrink:0}
+@media(max-width:900px){
+.product-stage{grid-template-columns:minmax(0,1fr);text-align:center;gap:12px;padding:38px 26px 26px}
+.stage-copy{margin-inline:auto;padding-bottom:8px}.stage-copy p{margin-inline:auto}
+.phone-wrap{margin-inline:auto}
+.feature-grid,.plans{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:620px){
+.wrap{width:calc(100% - 32px)}
+.hero-wordmark{font-size:clamp(39px,12vw,66px);letter-spacing:.025em;margin-top:24px}
+.hero-wordmark b{font-size:12px;letter-spacing:.28em}
+.hero-tagline{font-size:clamp(16px,5vw,21px);letter-spacing:.06em;padding-inline:8px}
+.hero-lead{font-size:12px;line-height:2.15}
+.cosmos-art{height:310px;margin-top:0;transform:none}
+.cosmos-core{width:190px;height:190px}
+.cosmos-orbit{width:min(560px,115vw);height:210px}
+.orbit-two{width:min(460px,100vw);height:180px}
+.orbit-three{width:min(340px,88vw);height:145px}
+.product-stage{margin-top:8px;margin-bottom:58px;padding:32px 18px 22px;border-radius:22px}
+.stage-copy h2{font-size:clamp(27px,8vw,36px);letter-spacing:-.7px}
+.phone-wrap{transform:scale(.92);transform-origin:top center;margin-bottom:-12px}
+.feature-grid,.plans,.steps{grid-template-columns:minmax(0,1fr)}
+.feature,.plan{padding:24px 21px}
+.section{padding:62px 0}
+.heading{font-size:clamp(26px,7vw,34px);line-height:1.45}
+.sub{font-size:12px;line-height:2.15;padding-inline:6px}
+.hero-actions .hero-pill{min-width:0}
+.micro-proof{line-height:1.8}
+.foot{gap:14px}
+}
+@media(max-width:380px){
+.brand{font-size:10px;letter-spacing:1px}
+.nav-actions>.btn{padding:9px 10px}
+.hero-wordmark{font-size:38px}
+.cosmos-art{height:280px}
+.cosmos-core{width:165px;height:165px}
+.phone-wrap{transform:scale(.84);margin-bottom:-28px}
+}
+html[dir="ltr"] .hero-wordmark{letter-spacing:clamp(.01em,.075em,.11em)}
+html[dir="ltr"] .hero-wordmark b{letter-spacing:clamp(.15em,.4em,.48em)}
+</style>
 </head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#"><span class="logo">M</span><span>MASHTI NETWORK<small>SECURE • PRIVATE • CONNECTED</small></span></a><nav class="navlinks"><a href="#features" data-fa="ویژگی‌ها" data-en="Features">ویژگی‌ها</a><a href="#plans" data-fa="پلن‌ها" data-en="Plans">پلن‌ها</a><a href="#how" data-fa="راهنمای خرید" data-en="How it works">راهنمای خرید</a><a href="#faq" data-fa="سوالات متداول" data-en="FAQ">سوالات متداول</a></nav><div class="nav-actions"><button class="lang" id="langToggle" type="button" aria-label="Switch language">EN</button><a class="btn" href="https://t.me/MashtiNetwork" target="_blank" rel="noopener" data-fa="خرید و مشاوره ↗" data-en="Get started ↗">خرید و مشاوره ↗</a></div></div></header>
